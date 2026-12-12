@@ -64,7 +64,7 @@ Infants/Children can only travel with adult.
 ### My price rule
 > Look at your labels first. Write a rule a script can check without guessing what the bot meant. Then ask: "Build my price check and run it."
 
--
+any prices mentioned must match the given policy
 
 ### What the check showed
 > The lab tests your check on the 10 you read (and your labels), then on 20 replies you haven't read, then 6 tricky ones.
