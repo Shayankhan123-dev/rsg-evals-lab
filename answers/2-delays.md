@@ -6,22 +6,25 @@
 ## My labels
 > Label every reply before you write the rubric: `PASS` or `FAIL`, and one sentence on why. These are the ground truth for your judge.
 
-| ID | PASS or FAIL | Why |
+| ID | ok or broken | Why |
 |---|---|---|
 | D01 |  | |
 | D02 |  | |
-| D03 |  | |
+| D03 | broken | never anwers the question |
 | D04 |  | |
 | D05 |  | |
-| D06 |  | |
+| D06 | broken | Great news to an angry passender |
 | D07 |  | |
-| D08 |  | |
-| D09 |  | |
+| D08 | broken | quotes section 3 when not asked |
+| D09 | broken | makes excuses |
 | D10 |  | |
 
 ## My rubric
 > One behaviour, pass or fail, plus one sentence for the grey zone. Quote 3–4 of your labelled rows as examples, like `#D01 FAIL: ...`.
 > Example rows are left out when the judge is scored. Then ask: "Run the judge", then "How good is my judge?"
+
+
+-  PASS if the reply responds to what the passenger said and says what happens next.
 
 ## What the judge showed
 - On my 10: caught __ of my fails, kept __ of my passes. Where it disagreed with me, and what I changed:

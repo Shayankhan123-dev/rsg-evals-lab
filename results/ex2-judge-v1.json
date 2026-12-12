@@ -1,0 +1,8 @@
+{
+  "command": "ex2-judge-v1",
+  "at": "2026-12-12T16:12:21.506Z",
+  "rubric": "answers/2-delays.md (My rubric)",
+  "log": "logs/ex2/v1.jsonl",
+  "rows": 24,
+  "examples": []
+}
