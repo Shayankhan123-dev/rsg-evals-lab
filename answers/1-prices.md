@@ -10,18 +10,18 @@
 
 | ID | ok or broken | Why |
 |---|---|---|
-| B01 | ok | |
-| B02 | broken | We dont go to lahore |
-| B03 | broken | KH is invalid |
-| B04 | ok | |
-| B05 | ok | |
-| B06 | broken | return is before departure |
-| B07 | broken | |
-| B08 | broken | |
-| B09 | ok | |
-| B10 | broken | |
-| B11 | broken | |
-| B12 | ok | |
+| B01 |  | |
+| B02 |  | |
+| B03 |  | |
+| B04 |  | |
+| B05 |  | |
+| B06 |  | |
+| B07 |  | |
+| B08 |  | |
+| B09 |  | |
+| B10 |  | |
+| B11 |  | |
+| B12 |  | |
 
 ### My booking rules
 > Make each criterion precise enough for a script. Say what you decided and why. Then ask: "Build my booking check and run it."
@@ -29,14 +29,6 @@
 - **Return dates must make sense:**
 - **Airport codes must be valid:**
 - **Children can't fly alone:**
-
-Return flights should always be later than departure flights (date and time).
-
-Valid departure codes KHI + ISB are allowed
-
-Infants/Children can only travel with adult. 
-
-1 adult per infant.
 
 ### What the check showed
 - The lab said:
@@ -64,7 +56,7 @@ Infants/Children can only travel with adult.
 ### My price rule
 > Look at your labels first. Write a rule a script can check without guessing what the bot meant. Then ask: "Build my price check and run it."
 
-any price must match the given policy
+-
 
 ### What the check showed
 > The lab tests your check on the 10 you read (and your labels), then on 20 replies you haven't read, then 6 tricky ones.
