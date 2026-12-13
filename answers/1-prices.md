@@ -10,8 +10,8 @@
 
 | ID | ok or broken | Why |
 |---|---|---|
-| B01 |  | |
-| B02 |  | |
+| B01 | ok | Acceptance criteria works|
+| B02 | Not ok | Return dates wrong |
 | B03 |  | |
 | B04 |  | |
 | B05 |  | |
